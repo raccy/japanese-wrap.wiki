@@ -1,7 +1,6 @@
 h1. Japanese Wrap Package
 
-色々解説とかはこっちに載せる予定です。
-ページは左から選んでください。
+新しいページはこっちです。
 
-Atom v0.127.0 にSoft Wrap周りのバグがあるっぽい。
-0.1.1以降使ってください。
+http://raccy.github.io/japanese-wrap/
+
