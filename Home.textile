@@ -1,6 +1,7 @@
 h1. Japanese Wrap Package
 
-新しいページはこっちです。
+サイトを移しました。新しいページは下記になります。
 
-http://raccy.github.io/japanese-wrap/
+"http://raccy.github.io/japanese-wrap/":http://raccy.github.io/japanese-wrap/
 
+ここにある情報は古いので、そのうち消します。
