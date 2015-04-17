@@ -1,4 +1,4 @@
- # Japanese Wrap Package
+# Japanese Wrap Package
 
 やっぱりこっちで、管理します。
 
